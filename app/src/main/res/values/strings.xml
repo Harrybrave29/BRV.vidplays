@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">BRV Video Player</string>
+    <string name="app_subtitle">Liquid Glass Edition</string>
+    <string name="action_add_videos">Add Videos</string>
+    <string name="action_pick_video">Pick from Device</string>
+    <string name="action_reset">Reset defaults</string>
+    <string name="action_copy_json">Copy JSON</string>
+    <string name="action_save_preset">Save Preset</string>
+    <string name="action_expand_dock">Expand glass controls</string>
+    <string name="action_collapse_dock">Collapse glass controls</string>
+    <string name="action_cycle_quality">Cycle quality tier</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_player">Player</string>
+    <string name="tab_settings">Settings</string>
+    <string name="label_blur_radius">Blur Radius</string>
+    <string name="label_glass_quality">Glass Quality</string>
+    <string name="label_motion_speed">Motion Speed</string>
+    <string name="label_theme_mode">Visual Theme</string>
+    <string name="theme_deep_ocean">Deep Ocean Aurora</string>
+    <string name="theme_liquid_glass">Liquid Glass Style</string>
+    <string name="cd_backdrop">Active visual theme backdrop</string>
+    <string name="cd_video_thumbnail">Video thumbnail preview</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_previous_video">Previous video</string>
+    <string name="cd_next_video">Next video</string>
+    <string name="cd_remove_video">Remove video from library</string>
+    <string name="cd_fullscreen">Toggle expanded player view</string>
+    <string name="cd_mute">Toggle mute</string>
+    <string name="cd_delete_preset">Delete custom preset</string>
+</resources>

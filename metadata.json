@@ -1,0 +1,6 @@
+{
+  "name": "BRV Video Player",
+  "description": "Video player with real thumbnails, zero-permission media picker, switchable Deep Ocean Aurora and Liquid Glass themes, and a floating liquid glass control dock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

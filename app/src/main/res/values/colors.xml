@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ocean_void">#FF040A14</color>
+    <color name="ocean_deep">#FF071726</color>
+    <color name="ocean_icon_bg">#FF050D20</color>
+    <color name="aurora_cyan">#FF00E5FF</color>
+    <color name="aurora_teal">#FF14F1C9</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
